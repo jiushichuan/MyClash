@@ -608,7 +608,7 @@ const serviceConfigs = [
     ipRules: ['RULE-SET,twitter_ip,Twitter'],
   },
   {
-    name: 'Reddit',
+    icon: '[https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Reddit.png](https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Reddit.png)',,
     baseOption: selectBaseOption,
     providers: {
       reddit: {
