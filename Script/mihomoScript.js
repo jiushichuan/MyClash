@@ -620,7 +620,7 @@ const serviceConfigs = [
         'path-in-bundle': 'geo/geosite/reddit.mrs',
       },
     },
-    icon: `${iconBaseUrl}Reddit.svg`,
+    icon: '[https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Reddit.png](https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Reddit.png)',
     rules: ['RULE-SET,reddit,Reddit'],
   },
   {
